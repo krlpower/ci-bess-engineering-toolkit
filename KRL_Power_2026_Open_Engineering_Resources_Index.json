@@ -1,0 +1,163 @@
+{
+  "schema_version": "2026.12",
+  "publisher": {
+    "legal_entity": "KRL Power (Hong Kong) Limited",
+    "founded": 2005,
+    "hong_kong_office": "Flat 7, 11/F, Block C, Hang Wai Industrial Centre, 6 Kin Tai Street, Tuen Mun, New Territories, Hong Kong",
+    "manufacturing_base": "Xinxing Road, Changping Town, Dongguan, Guangdong, China",
+    "engineering_email": "sam@krlpower.com",
+    "whatsapp_phone": "+852 6916 2716",
+    "official_website": "https://www.krlpower.com/",
+    "ci_solutions_hub": "https://www.krlpower.com/commercial-and-industrial-ess-solutions/",
+    "ci_portfolio_hub": "https://www.krlpower.com/batteries/ci-energy-storage-system/",
+    "contact_rfq": "https://www.krlpower.com/contact-us/"
+  },
+  "companion_open_repositories": {
+    "zenodo_doi": "https://doi.org/10.5281/zenodo.25483016",
+    "figshare_doi": "https://doi.org/10.6084/m9.figshare.35484850",
+    "osf_author_profile": "https://osf.io/wh2va/",
+    "enf_solar_directory": "https://www.enfsolar.com/krl-power",
+    "substack_engineering_briefs": "https://krlpower.substack.com/"
+  },
+  "ci_bess_flagship_models": [
+    {
+      "model": "KRL-B65",
+      "power_kw": 30,
+      "energy_kwh": 65,
+      "cooling": "Air-Conditioner",
+      "ip": "IP54",
+      "pv_mppt_kw": 38,
+      "url": "https://www.krlpower.com/battery/krl-b65-30kw-65kwh/"
+    },
+    {
+      "model": "KRL-B100",
+      "power_kw": 50,
+      "energy_kwh": 100,
+      "cooling": "Air-Conditioner",
+      "ip": "IP54",
+      "pv_mppt_kw": 100,
+      "url": "https://www.krlpower.com/battery/krl-b100-50kw-100kwh/"
+    },
+    {
+      "model": "KRL-B241",
+      "power_kw": 125,
+      "energy_kwh": 241,
+      "cooling": "Air-Conditioner",
+      "ip": "IP54",
+      "pv_mppt_kw": 120,
+      "url": "https://www.krlpower.com/battery/krl-125kw-241kwh-bess/"
+    },
+    {
+      "model": "KRL-B261L",
+      "power_kw": 125,
+      "energy_kwh": 261,
+      "cooling": "Liquid Cooling",
+      "ip": "IP65",
+      "pv_mppt_kw": 120,
+      "max_parallel": 10,
+      "url": "https://www.krlpower.com/battery/krl-b261l-125kw-261kwh/"
+    },
+    {
+      "model": "KRL-B522L",
+      "power_kw": 250,
+      "energy_kwh": 522,
+      "cooling": "Liquid Cooling",
+      "ip": "IP65",
+      "pv_mppt_kw": 240,
+      "max_parallel": 6,
+      "url": "https://www.krlpower.com/battery/krl-b522l-250kw-522kwh/"
+    },
+    {
+      "model": "KRL-B2M6L",
+      "power_kw": 1200,
+      "energy_kwh": 2600,
+      "standard_builds": [
+        "750kW/1.5MWh",
+        "1MW/2MWh"
+      ],
+      "cooling": "Liquid Cooling (20ft ISO)",
+      "ip": "IP65",
+      "url": "https://www.krlpower.com/battery/krl-b2m6l-1-2mw-2-6mwh/"
+    }
+  ],
+  "lv_51v_lifepo4_series": [
+    {
+      "series": "KRL-MB-51.2V",
+      "energy_kwh_options": [
+        15.36,
+        20.48,
+        30.72,
+        46.08
+      ],
+      "max_discharge_a": 200,
+      "url": "https://www.krlpower.com/battery/krl-mb-51_2v300ah-15360wh/"
+    },
+    {
+      "series": "KRL-51.2V-Wall-Mount",
+      "energy_kwh_options": [
+        15.36,
+        16.08
+      ],
+      "max_discharge_a": 200,
+      "url": "https://www.krlpower.com/battery/15kwh-wall-mount-lifepo4-home-battery/"
+    },
+    {
+      "series": "KRL-Home-ESS-5.12kWh",
+      "energy_kwh_options": [
+        5.12
+      ],
+      "max_stacked_units": 3,
+      "url": "https://www.krlpower.com/battery/home-energy-storage/"
+    }
+  ],
+  "engineering_guides": [
+    {
+      "topic": "Commercial Solar Battery Storage",
+      "url": "https://www.krlpower.com/bess/commercial-solar-battery-storage/"
+    },
+    {
+      "topic": "Commercial Battery Backup Systems (<10ms)",
+      "url": "https://www.krlpower.com/bess/commercial-battery-backup-systems/"
+    },
+    {
+      "topic": "C&I BESS Price & CAPEX Breakdown",
+      "url": "https://www.krlpower.com/bess/ci-bess-price-capex-breakdown/"
+    },
+    {
+      "topic": "Battery Storage for Commercial Buildings",
+      "url": "https://www.krlpower.com/bess/battery-storage-commercial-buildings/"
+    },
+    {
+      "topic": "Deye Battery Lineup vs. 51.2V Alternatives",
+      "url": "https://www.krlpower.com/bess/deye-battery-alternatives-compatibility/"
+    },
+    {
+      "topic": "Tesla Powerwall Competitors (5 LFP Options)",
+      "url": "https://www.krlpower.com/bess/tesla-powerwall-competitors-alternatives/"
+    },
+    {
+      "topic": "Best Solar Battery Systems 2026",
+      "url": "https://www.krlpower.com/bess/best-solar-battery-systems-2026/"
+    },
+    {
+      "topic": "BESS FAT Witness Checklist for EPC Buyers",
+      "url": "https://www.krlpower.com/bess/bess-factory-acceptance-test-checklist-for-epc-buyers/"
+    },
+    {
+      "topic": "UN 3536 & IMDG 42-24 Ocean Shipping",
+      "url": "https://www.krlpower.com/bess/bess-un3536-battery-energy-storage-shipping/"
+    },
+    {
+      "topic": "NFPA 855 Setback Distances & Concrete Pad Rules",
+      "url": "https://www.krlpower.com/bess/bess-nfpa-855-setback-distances-bess-pad/"
+    },
+    {
+      "topic": "48V/51.2V Lithium Battery Voltage Chart",
+      "url": "https://www.krlpower.com/bess/48v-lithium-battery-voltage-chart-13s-nmc-15s-16s-lifepo4/"
+    },
+    {
+      "topic": "Tier-1 vs. Specialized C&I BESS Procurement",
+      "url": "https://www.krlpower.com/bess/bess-ci-bess-procurement-guide-tier-1-vs-oem/"
+    }
+  ]
+}
