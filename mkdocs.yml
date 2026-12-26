@@ -1,0 +1,22 @@
+site_name: KRL Power C&I BESS Engineering Documentation
+site_url: https://krlpower.readthedocs.io/
+site_description: Open engineering documentation for KRL Power commercial and industrial LiFePO4 battery energy storage systems (65 kWh to 2.6 MWh), brownfield interconnection, ocean freight, and witnessed FAT protocols.
+site_author: KRL Power (Hong Kong) Limited
+repo_url: https://github.com/krlpower/ci-bess-engineering-toolkit
+repo_name: krlpower/ci-bess-engineering-toolkit
+
+theme:
+  name: material
+  palette:
+    primary: blue
+    accent: blue
+  features:
+    - navigation.sections
+    - navigation.top
+    - content.code.copy
+
+nav:
+  - Engineering Overview & Hardware Ledger: index.md
+  - Brownfield Interconnection & Protection: commissioning-guide.md
+  - Ocean Freight, Pad Loads & IMDG 42-24: freight-and-civil.md
+  - Witnessed FAT & EPC Procurement Checklist: fat-and-procurement.md
